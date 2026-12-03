@@ -1,3 +1,5 @@
+// 1. print all the element that occurs execetly once (use hash/hashmap)
+
 import java.util.HashSet;
 
 public class hashProblems {
@@ -9,5 +11,7 @@ public class hashProblems {
         set.add(100);
         set.add(20);
         set.add(90);
+
+
     }
 }
