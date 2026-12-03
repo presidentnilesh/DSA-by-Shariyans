@@ -4,14 +4,13 @@ import java.util.HashSet;
 
 public class hashProblems {
     public static void main(String[] args){
-        HashSet<Integer> set = new HashSet<>() ;
+       int[] arr = { 1, 2,3 ,1, 1, 3,1,1,1,1 ,6, 7};
+       HashSet<Integer> set = new HashSet<>();
 
-        set.add(20);
-        set.add(50);
-        set.add(100);
-        set.add(20);
-        set.add(90);
+       for ( int x : arr){
+        set.add(x);
+       }
 
-
+       System.out.println(set);
     }
 }
